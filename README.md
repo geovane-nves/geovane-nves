@@ -6,7 +6,7 @@
 ## 👨‍💻 About me
 
 - 🔭 Currently studying: **Systems Analysis and Development**
-- 🌱 Language studying: **PYTHON In FRAMEWORKS**
+- 🌱 Language studying: **REACT**
 - 👯 Looking to collaborate on: **OPEN SOURCE PROJECTS**
 - 💬 Ask me about: **PROGRAMMING / TECHNOLOGY**
 - 📫 Contact: **geonevesrodrigues@email.com**
