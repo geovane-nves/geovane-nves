@@ -1,31 +1,50 @@
-<h1 align="center">👋 Hi, I'm Geovane</h1>
-<h3 align="center">💻 Developer | Passionate about technology</h3>
+<div align="center">
 
----
+  <img src=Banner.png/>
 
-## 👨‍💻 About me
+  <br>
+  <br>
 
-- 🔭 Currently studying: **Systems Analysis and Development**
-- 🌱 Language studying: **REACT**
-- 👯 Looking to collaborate on: **OPEN SOURCE PROJECTS**
-- 💬 Ask me about: **PROGRAMMING / TECHNOLOGY**
-- 📫 Contact: **geonevesrodrigues@email.com**
+  [![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github)](https://github.com/geovane-nves)
+  &nbsp;&nbsp;&nbsp;
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](#)
+  &nbsp;&nbsp;&nbsp;
+  [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
 
----
 
-<h3 align="center"> Technologies I use</h3>
+</div>
+
+## About Me
+
+I'm **Geovane Neves**, an Analysis and Systems Development student at **IF Baiano – Campus Guanambi, Brazil**.
+
+I enjoy turning programming concepts into working software, understanding how systems fit together, and improving one project at a time.
+
+My interests include **Software Engineering, Backend Development, Web Development and Information Security**.
+
+<br>
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td align="left" valign="top">
+      <strong>Languages, Markup & Frameworks</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=java,python,c,js,ts,html,css,spring,django,react&theme=dark" />
+    </td>
+    <td align="left" valign="top">
+      <strong>Databases & Developer Tools</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,vscode,idea,git,github,docker,postman,linux,figma&theme=dark" />
+    </td>
+  </tr>
+</table>
+
+<br>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,java,js,ts,c,python,spring,postgres,mysql&amp;theme=light&amp;perline=15" height="40" alt="Tech Stack" />
-  <img src="https://skillicons.dev/icons?i=git,docker,figma,linux&theme=light&perline=15" height="40" alt="Tech Stack" />
+<h3>Technical Foundations</h3>
+
+  
+  `Object-Oriented Programming` `REST APIs` `Mobile` `JWT Authentication` `Security` `Data Structures` `Algorithms` `SQL` `Problem Solving`
+
 </div>
-
----
-
-###
-
-<div>
-  <img style="130%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=9d00ff"  />
-</div>
-
-###
