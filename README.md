@@ -41,10 +41,7 @@ My interests include **Software Engineering, Backend Development, Web Developmen
 
 <br>
 
-<div align="center">
-<h3>Technical Foundations</h3>
+## Technical Foundations
 
   
   `Object-Oriented Programming` `REST APIs` `Mobile` `JWT Authentication` `Security` `Data Structures` `Algorithms` `SQL` `Problem Solving`
-
-</div>
